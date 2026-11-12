@@ -1,0 +1,38 @@
+!DOCTYPE
+
+<html>
+    <head></head>
+    <body>
+
+        <div class="wrapper">
+
+        <h1>Stopwatch</h1>
+
+        <p>
+            <span id="seconds ">00</span> :
+             <span id="milliseconds">00</span>
+        </p>
+
+        <button id="button-start">Start</button>
+        <button id="button-stop">Stop</button>
+        <button id="button-reset">Reset</button>
+             </div>
+
+             <script>
+                var seconds =0;
+                var milliseconds = 0;
+                var Interval;
+
+                var appendMilliseconds = document.getElementById("milliseconds");
+                var appendSeconds = document.getElementById("seconds"); 
+                var buttonStart = document.getElementById("button-start");
+                var buttonStop = document.getElementById("button-stop");
+                var buttonReset = document.getElementById("button-reset");
+                
+                buttonStart.onclick = function() {
+                    clearInterval(Interval);
+                    Interval = setInterval(startTimer,);
+                }
+             </script>
+    </body>
+</html>
